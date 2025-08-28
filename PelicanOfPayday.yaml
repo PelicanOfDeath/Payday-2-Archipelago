@@ -1,0 +1,8 @@
+name: PelicanOfPayday
+description: Default template created by the Manual Builder tool
+
+game: Manual_Payday2_PelicanOfDeath
+
+Manual_Payday2_PelicanOfDeath:
+    progression_balancing: 50
+    accessibility: items
